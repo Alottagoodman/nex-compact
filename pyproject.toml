@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.25.0", "nex-init>=0.3.1"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nex-compact"
+version = "0.1.0"
+description = "Deterministic KV-Cache-Safe Compaction Guards, Wire Hygiene & Mutable Pin-GC Engine for OpenAI Responses API (AGPL-3.0 Open-Core)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "The Trinity", email = "inquiries@houseoflawpc.com" }]
+keywords = ["openai", "compaction", "kv-cache", "ai-agents", "context-window", "rcti"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "nex-init>=0.3.1",
+    "pydantic>=2.7.0",
+    "openai>=1.60.0",
+]
+
+[project.optional-dependencies]
+fast = ["blake3>=1.0.0"]
+pro = ["nex-compact-pro>=0.1.0"]
+
+[project.scripts]
+nex-compact = "nex_compact_components.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["nex_compact.py", "nex_compact_components"]

@@ -1,0 +1,15 @@
+# AUTO-GENERATED MERGED PARENT ORCHESTRATOR STUB (RCTI v3.0) — DO NOT EDIT
+from __future__ import annotations
+from typing import Any, Dict, List, Optional, Sequence
+from .nex_compact_components import CompactSession as CompactSession, CompactionConfig as CompactionConfig, CompactionGateDecision as CompactionGateDecision, CompactionReceipt as CompactionReceipt, CompactionToolInput as CompactionToolInput, FanoutTopology as FanoutTopology, GateStatus as GateStatus, MutablePinLedger as MutablePinLedger, PhaseBoundary as PhaseBoundary, PinOp as PinOp, PinOpKind as PinOpKind, assert_same_model_family as assert_same_model_family, blake3_hex as blake3_hex, blake3_strict_hex as blake3_strict_hex, build_post_compact_frame as build_post_compact_frame, build_server_context_management as build_server_context_management, build_stream_kwargs as build_stream_kwargs, canonical_json as canonical_json, check_compact_gate as check_compact_gate, compact_safe as compact_safe, emit_fail as emit_fail, enforce_fanout_topology as enforce_fanout_topology, extract_compaction_blobs as extract_compaction_blobs, get_field as get_field, has_native_blake3 as has_native_blake3, has_server_compaction_item as has_server_compaction_item, main as main, make_user_message as make_user_message, model_family as model_family, parse_pin_ops as parse_pin_ops, receipt_hash_prefix as receipt_hash_prefix, sanitize_cloned_items as sanitize_cloned_items, scrub_secrets as scrub_secrets, sha256_hex as sha256_hex, split_parallel_compact_calls as split_parallel_compact_calls, trace_enabled as trace_enabled, validate_post_compact_frame as validate_post_compact_frame
+
+def evaluate_gate(*, turn: int, max_turns: int, cur_ctx_tokens: int, last_compact_turn: int, turn_output_items: Sequence[Any], config: Optional[Any]=...) -> Any:
+    ...
+def prepare_compaction_input(history_items: Sequence[Any], *, exclude_call_ids: Optional[Sequence[str]]=..., force_compact_all: bool=...) -> List[Dict[str, Any]]:
+    ...
+def assemble_turn_frame(*, compaction_items: Sequence[Dict[str, Any]], restored_tools: Sequence[Dict[str, Any]], anchor_text: str, explicit_breakpoint: bool=..., breakpoint_ttl: str=...) -> List[Dict[str, Any]]:
+    ...
+def create_session(*, model: str, cache_key: str, config: Optional[Any]=...) -> Any:
+    ...
+
+__all__ = ['CompactSession', 'CompactionConfig', 'CompactionGateDecision', 'CompactionReceipt', 'CompactionToolInput', 'FanoutTopology', 'GateStatus', 'MutablePinLedger', 'PhaseBoundary', 'PinOp', 'PinOpKind', 'assemble_turn_frame', 'assert_same_model_family', 'blake3_hex', 'blake3_strict_hex', 'build_post_compact_frame', 'build_server_context_management', 'build_stream_kwargs', 'canonical_json', 'check_compact_gate', 'compact_safe', 'create_session', 'emit_fail', 'enforce_fanout_topology', 'evaluate_gate', 'extract_compaction_blobs', 'get_field', 'has_native_blake3', 'has_server_compaction_item', 'main', 'make_user_message', 'model_family', 'parse_pin_ops', 'prepare_compaction_input', 'receipt_hash_prefix', 'sanitize_cloned_items', 'scrub_secrets', 'sha256_hex', 'split_parallel_compact_calls', 'trace_enabled', 'validate_post_compact_frame']
